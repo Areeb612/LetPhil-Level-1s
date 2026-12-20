@@ -1,3 +1,4 @@
 This is the list of completed projects for Let Phil Level 1s:
 - My First Webpage
 - My Personal Blog Homepage
+- Style A Card
