@@ -1,0 +1,37 @@
+article {
+    border: 1px solid black;
+    width: 60%;
+    margin: 30% auto;
+    padding: 30px;
+    background-color: #ddd;
+    border-radius: 5px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+article:hover {
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.8);
+}
+
+h2 {
+    text-align: center;
+}
+
+.highlight {
+    background-color: yellow;
+}
+
+.highlight:hover {
+    font-weight: bold;
+}
+
+.quote::before {
+    content:'"';
+    font-size: 20px;
+    color: gray;
+}
+
+.quote::after {
+    content:'"';
+    font-size: 20px;
+    color: gray;
+}
