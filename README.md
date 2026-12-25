@@ -7,3 +7,4 @@ This is the list of completed projects for Let Phil Level 1s:
 - Style A Blog Post With Typography
 - Create A Hero Section
 - Responsive Pricing Cards
+- Responsive Blog Layout
