@@ -9,3 +9,4 @@ This is the list of completed projects for Let Phil Level 1s:
 - Responsive Pricing Cards
 - Responsive Blog Layout
 - Updated Blog With CSS
+- Build A Simple Calculator
