@@ -11,3 +11,4 @@ This is the list of completed projects for Let Phil Level 1s:
 - Updated Blog With CSS
 - Build A Simple Calculator
 - To-do List with Loops
+- Interactive Grade Calculator
