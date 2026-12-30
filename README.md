@@ -14,3 +14,4 @@ This is the list of completed projects for Let Phil Level 1s:
 - Interactive Grade Calculator
 - Student Management System
 - Dice Roller/Score Tracker
+- Interactive To-do List
