@@ -15,3 +15,4 @@ This is the list of completed projects for Let Phil Level 1s:
 - Student Management System
 - Dice Roller/Score Tracker
 - Interactive To-do List
+- Interactive Color Changer
