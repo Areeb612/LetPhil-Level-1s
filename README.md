@@ -16,3 +16,4 @@ This is the list of completed projects for Let Phil Level 1s:
 - Dice Roller/Score Tracker
 - Interactive To-do List
 - Interactive Color Changer
+- Simulated API Call With Loading
